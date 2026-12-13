@@ -1,0 +1,64 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&family=Long+Cang&family=Noto+Serif+SC:wght@300;400&display=swap');
+
+/* 志莽行书自托管，避免网络字体加载失败回退成细钢笔字 */
+@font-face {
+  font-family: 'Zhi Mang Xing';
+  src: url('/fonts/ZhiMangXing-Regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  font-family: 'DM Sans', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+  color: #edf5ff;
+  background: #05080d;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  color-scheme: dark;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  width: 100%;
+  min-width: 320px;
+  min-height: 100%;
+  margin: 0;
+}
+
+body {
+  overflow: hidden;
+}
+
+button,
+a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+button {
+  font: inherit;
+}
+
+button:focus-visible {
+  outline: 1px solid #69b7ff;
+  outline-offset: 3px;
+}
+
+button,
+a,
+.city-panel {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(103, 165, 220, 0.28) transparent;
+}
+
+::selection {
+  color: #fff;
+  background: rgba(56, 143, 229, 0.45);
+}
